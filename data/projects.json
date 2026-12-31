@@ -2174,5 +2174,11 @@
     "repo": "hAcKlyc/MyAgents",
     "category": "Coding Assistants",
     "description": "Local-first Tauri desktop workbench for Claude Code, Codex, DeepSeek Harness, MCP tools, and script-gated tasks."
+  },
+  {
+    "name": "Mainplane",
+    "repo": "mainplane-ai/mainplane",
+    "category": "Agents and Automation",
+    "description": "Agent harness and multi-machine workspace that orchestrates bots on your own machines with your own subscriptions."
   }
 ]
