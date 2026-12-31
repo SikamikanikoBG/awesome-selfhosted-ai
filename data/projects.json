@@ -2180,5 +2180,11 @@
     "repo": "mainplane-ai/mainplane",
     "category": "Agents and Automation",
     "description": "Agent harness and multi-machine workspace that orchestrates bots on your own machines with your own subscriptions."
+  },
+  {
+    "name": "LangChain",
+    "repo": "langchain-ai/langchain",
+    "category": "Agents and Automation",
+    "description": "Framework for building LLM applications and agents with composable chains, tools and integrations."
   }
 ]
