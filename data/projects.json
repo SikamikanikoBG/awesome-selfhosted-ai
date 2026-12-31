@@ -2207,5 +2207,12 @@
     "category": "Chat Interfaces",
     "description": "Self-hosted chat app for local and cloud LLMs, with web search, voice, coding agents, and iOS and Android apps.",
     "rising": true
+  },
+  {
+    "name": "ViralMint",
+    "repo": "openclaw-easy/ViralMint",
+    "category": "Image and Video Generation",
+    "description": "Desktop app that cuts long videos into captioned shorts and builds narrated videos, with local Whisper and MCP tools.",
+    "rising": true
   }
 ]
