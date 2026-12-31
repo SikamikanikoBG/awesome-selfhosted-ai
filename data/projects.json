@@ -2186,5 +2186,12 @@
     "repo": "langchain-ai/langchain",
     "category": "Agents and Automation",
     "description": "Framework for building LLM applications and agents with composable chains, tools and integrations."
+  },
+  {
+    "name": "HobStack",
+    "repo": "HobStack/hobstack",
+    "category": "Coding Assistants",
+    "description": "Runs teams of Claude Code agents from a local browser task board, with a lead, specialists and reviewers.",
+    "rising": true
   }
 ]
