@@ -2193,5 +2193,12 @@
     "category": "Coding Assistants",
     "description": "Runs teams of Claude Code agents from a local browser task board, with a lead, specialists and reviewers.",
     "rising": true
+  },
+  {
+    "name": "Kaeso",
+    "repo": "logicplanes/kaeso",
+    "category": "Model Gateways and Routers",
+    "description": "Self-hosted Rust gateway with one API for OpenAI, Anthropic, Gemini and local models.",
+    "rising": true
   }
 ]
