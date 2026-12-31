@@ -2200,5 +2200,12 @@
     "category": "Model Gateways and Routers",
     "description": "Self-hosted Rust gateway with one API for OpenAI, Anthropic, Gemini and local models.",
     "rising": true
+  },
+  {
+    "name": "OvertChat",
+    "repo": "yoloyash/overtchat",
+    "category": "Chat Interfaces",
+    "description": "Self-hosted chat app for local and cloud LLMs, with web search, voice, coding agents, and iOS and Android apps.",
+    "rising": true
   }
 ]
